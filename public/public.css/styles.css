@@ -1,0 +1,107 @@
+/* ==========================================
+   FEU Cavite – Guidance Counseling & Career Office
+   Standalone front-end (no Laravel required)
+   ========================================== */
+
+:root {
+  --feu-green: #0b5d1e;      /* Deep institutional green */
+  --feu-green-2: #19703a;    /* Secondary green */
+  --feu-gold: #ffc72c;       /* Accent gold */
+  --text: #111;              /* Primary text */
+  --muted: #4b4b4b;          /* Muted text */
+  --card-bg: #fff;
+  --page-bg: #f5f7f4;
+  --border: #e5e7e9;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--text);
+  background: var(--page-bg);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
+
+/* Top utility bar */
+.utility-bar {
+  background: var(--feu-green);
+  color: #fff;
+  border-bottom: 4px solid var(--feu-gold);
+}
+.utility-title {
+  margin: 0;
+  padding: 10px 0;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Header */
+.site-header { background: #fff; border-bottom: 1px solid var(--border); }
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand-text { font-weight: 700; color: var(--feu-green); letter-spacing: .5px; }
+.brand-mark {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, var(--feu-gold), var(--feu-green));
+  outline: 2px solid var(--feu-green);
+}
+
+/* Nav */
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 24px; }
+.nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+.nav a:hover, .nav a.active { color: var(--feu-green); }
+
+/* Content card */
+.content-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: clamp(16px, 3vw, 28px);
+  margin: 22px auto;
+  box-shadow: 0 1px 2px rgba(0,0,0,.04);
+}
+
+h1, h2, h3 { color: var(--feu-green); margin: 0 0 .35em; font-family: "Merriweather", Georgia, serif; }
+
+h1 { font-size: clamp(26px, 4vw, 32px); }
+
+h2 { font-size: clamp(22px, 3.2vw, 28px); }
+
+p { margin: 0 0 1em; }
+
+.dash-list { list-style: none; padding-left: 0; }
+.dash-list li { position: relative; padding-left: 18px; }
+.dash-list li::before {
+  content: "•"; /* bullet style similar to screenshot */
+  position: absolute; left: 0; top: 0; color: var(--feu-green-2);
+}
+
+/* Section banner */
+.section-banner { background: var(--feu-green); color: #fff; border-bottom: 4px solid var(--feu-gold); }
+.section-banner h2 { color: #fff; text-align: center; padding: 10px 0; font-weight: 700; }
+
+/* Links */
+.content-card a { color: var(--feu-green-2); text-decoration: underline; }
+.content-card a:hover { color: var(--feu-green); }
+
+/* Footer */
+.site-footer { margin: 30px 0 40px; color: #6b6b6b; font-size: 14px; }
+.site-footer .container { text-align: center; }
+
+/* Responsive tweaks */
+@media (max-width: 720px) {
+  .header-inner { flex-direction: column; gap: 10px; }
+}

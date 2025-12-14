@@ -1,0 +1,29 @@
+/* Announcements page with top navbar (matches screenshot) */
+:root { --feu-green:#0b5d1e; --feu-gold:#ffc72c; --text:#111; --muted:#4b4b4b; --border:#e5e7e9; }
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--text);background:#ffffff}
+.container{width:min(1100px,92vw);margin:0 auto}
+
+/* Top utility bar */
+.utility-bar{background:var(--feu-green);color:#fff;border-bottom:4px solid var(--feu-gold)}
+.utility-title{margin:0;padding:10px 0;text-align:center;font-weight:700}
+
+/* Header */
+.site-header{background:#fff;border-bottom:1px solid var(--border)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.brand-text{font-weight:700;color:var(--feu-green);letter-spacing:.5px}
+.brand-mark{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 35%, var(--feu-gold), var(--feu-green));outline:2px solid var(--feu-green)}
+
+/* Nav */
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:24px}
+.nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.nav a:hover,.nav a.active{color:var(--feu-green)}
+
+/* Page content */
+.page{background:#fff;padding:18px;margin:22px auto 28px;}
+.page h1{margin:0 0 16px;color:var(--feu-green);font-family:"Merriweather",Georgia,serif;font-size:28px}
+.card{border:1px dashed var(--border);padding:12px;border-radius:6px;background:#fafafa}
+
+/* Responsive */
+@media (max-width:720px){.header-inner{flex-direction:column;gap:10px}}
